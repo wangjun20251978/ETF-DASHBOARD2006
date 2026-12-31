@@ -1,13 +1,5 @@
 [
   {
-    "time": "2026-12-26 10:20",
-    "holds": "日经ETF(38.5)",
-    "total": 47,
-    "pass": 17,
-    "market": "弱势",
-    "weight": 20
-  },
-  {
     "time": "2026-12-26 11:04",
     "holds": "日经ETF(38.5)",
     "total": 48,
@@ -236,6 +228,14 @@
     "holds": "德国ETF(37.3)",
     "total": 48,
     "pass": 16,
+    "market": "弱势",
+    "weight": 20
+  },
+  {
+    "time": "2026-12-31 11:43",
+    "holds": "德国ETF(37.3)",
+    "total": 43,
+    "pass": 14,
     "market": "弱势",
     "weight": 20
   }
